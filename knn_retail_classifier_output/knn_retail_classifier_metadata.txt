@@ -1,0 +1,6 @@
+model_name: knn_retail_classifier
+n_neighbors: 4
+feature_columns: ['issue_category', 'issue_sub_category', 'issue_category_sub_category', 'product_sub_category', 'conversation', 'issue_area_Login and Account', 'issue_area_Order', 'issue_area_Shipping', 'issue_area_Shopping', 'issue_area_Warranty', 'customer_sentiment_negative', 'customer_sentiment_neutral', 'customer_sentiment_positive', 'product_category_Electronics', 'product_category_Men/Women/Kids', 'issue_complexity_less', 'issue_complexity_medium', 'agent_experience_level_inexperienced', 'agent_experience_level_junior', 'agent_experience_level_desc_handles customer inquiries independently, possess solid troubleshooting skills, and seek guidance from more experienced team members when needed.']
+target_column: agent_experience_level_desc_may struggle with ambiguous queries, rely on clarification from customers or guidance from senior team members, find it difficult to de-escalate tense situations, and may rely on predefined steps or escalate to supervisors for support
+metrics: {'accuracy': 0.855, 'precision': 0.7310249999999999, 'recall': 0.855, 'f1_score': 0.788167115902965}
+classes: None
